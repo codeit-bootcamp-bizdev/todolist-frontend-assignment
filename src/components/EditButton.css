@@ -1,0 +1,19 @@
+.edit-button {
+  display: flex;
+  gap: 2px;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid #0f172a;
+  border-radius: 24px;
+  width: 160px;
+  height: 56px;
+  background: #bef264;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 4px 3.5px 0px 0 #0f172a;
+}
+
+.edit-button:disabled {
+  background: #e2e8f0;
+}
+

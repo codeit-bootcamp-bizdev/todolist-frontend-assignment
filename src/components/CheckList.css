@@ -1,0 +1,39 @@
+.checklist {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 8px 12px;
+  border: 2px solid #0f172a;
+  border-radius: 9999px;
+  background: white;
+  text-decoration: none;
+  color: inherit;
+}
+
+.checklist-completed {
+  background: #ddd6fe;
+}
+
+.checklist-checkbox {
+  width: 32px;
+  height: 32px;
+  border: 2px solid;
+  border-radius: 9999px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fefce8;
+}
+
+.checkbox-completed {
+  background: #7c3aed;
+}
+
+.checklist-name {
+  flex: 1;
+}
+
+.name-completed {
+  text-decoration: line-through;
+}
+

@@ -1,0 +1,40 @@
+.add-button {
+  background: #7c3aed;
+  color: white;
+  border-radius: 24px;
+  width: 56px;
+  height: 56px;
+  padding: 16px;
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 4px 3.5px 0px 0 #0f172a;
+  flex-shrink: 0;
+  border: 2px solid #0f172a;
+  cursor: pointer;
+}
+
+.add-button:disabled {
+  background: #e2e8f0;
+  color: inherit;
+}
+
+.invert-icon {
+  filter: invert(1);
+}
+
+.add-button-text {
+  display: none;
+}
+
+@media (min-width: 640px) {
+  .add-button {
+    width: 160px;
+  }
+  
+  .add-button-text {
+    display: block;
+  }
+}
+

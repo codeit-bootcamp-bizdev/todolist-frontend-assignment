@@ -1,0 +1,49 @@
+.checklist-detail {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 64px;
+  gap: 16px;
+  padding: 0 12px;
+  border: 2px solid #0f172a;
+  border-radius: 24px;
+  background: white;
+}
+
+.detail-completed {
+  background: #ddd6fe;
+}
+
+.detail-checkbox {
+  width: 32px;
+  height: 32px;
+  border: 2px solid;
+  border-radius: 9999px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fefce8;
+  cursor: pointer;
+}
+
+.detail-checkbox-completed {
+  background: #7c3aed;
+}
+
+.detail-hidden-span {
+  font-weight: bold;
+  font-size: 20px;
+  visibility: hidden;
+  position: absolute;
+  z-index: -10;
+}
+
+.detail-input {
+  font-weight: bold;
+  font-size: 20px;
+  text-decoration: underline;
+  outline: none;
+  border: none;
+  background: transparent;
+}
+

@@ -1,0 +1,31 @@
+.gnb {
+  height: 60px;
+  background: white;
+  display: flex;
+  justify-content: center;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 10px 0;
+}
+
+.gnb-container {
+  width: 100%;
+  padding: 0 16px;
+  max-width: 1280px;
+}
+
+.gnb-logo {
+  display: inline-block;
+}
+
+@media (min-width: 640px) {
+  .gnb-container {
+    padding: 0 24px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .gnb-container {
+    max-width: 1280px;
+  }
+}
+

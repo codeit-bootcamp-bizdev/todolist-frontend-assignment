@@ -1,0 +1,17 @@
+.search-input {
+  color: #64748b;
+  background: #f1f5f9;
+  border-radius: 24px;
+  height: 56px;
+  padding: 0 24px;
+  outline: none;
+  width: 100%;
+  border: 2px solid #0f172a;
+  box-sizing: border-box;
+  box-shadow: 4px 3.5px 0px 0 #0f172a;
+}
+
+.search-input:focus {
+  color: #0f172a;
+}
+
